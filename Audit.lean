@@ -1,9 +1,142 @@
-import Conjectures.Goldbach.Anon13Zeros
+import Conjectures.Erdos.SkolemActiveIndex
+import Conjectures.Erdos.SkolemActiveSubsum
+import Conjectures.Erdos.SkolemAdaptedPresentationZeroComparison
+import Conjectures.Erdos.SkolemCoeffVector
+import Conjectures.Erdos.SkolemCommonIndex
+import Conjectures.Erdos.SkolemConfluentSamples
+import Conjectures.Erdos.SkolemContactNorm
+import Conjectures.Erdos.SkolemContactRestriction
+import Conjectures.Erdos.SkolemCramerHeight
+import Conjectures.Erdos.SkolemDifferentDivisibility
+import Conjectures.Erdos.SkolemDominantSimplePositivityThreshold
+import Conjectures.Erdos.SkolemEffectivePeriod
+import Conjectures.Erdos.SkolemEvalHeight
+import Conjectures.Erdos.SkolemExplicitHeightGap
+import Conjectures.Erdos.SkolemGridSeparator
+import Conjectures.Erdos.SkolemHeightOnePolynomial
+import Conjectures.Erdos.SkolemInputCertificate
+import Conjectures.Erdos.SkolemInputEnvelope
+import Conjectures.Erdos.SkolemIntegralDeterminant
+import Conjectures.Erdos.SkolemJordanChevalleyNewtonHenselSplitting
+import Conjectures.Erdos.SkolemKroneckerHeightStoppingThreshold
+import Conjectures.Erdos.SkolemMergedTail
+import Conjectures.Erdos.SkolemNonunitMass
+import Conjectures.Erdos.SkolemOrbitContact
+import Conjectures.Erdos.SkolemOrbitIndex
+import Conjectures.Erdos.SkolemPointFieldTransfer
+import Conjectures.Erdos.SkolemPowerDiscriminant
+import Conjectures.Erdos.SkolemRadicalDescent
+import Conjectures.Erdos.SkolemRadicalLift
+import Conjectures.Erdos.SkolemRootField
+import Conjectures.Erdos.SkolemSampleDescent
+import Conjectures.Erdos.SkolemSampleHeight
+import Conjectures.Erdos.SkolemSegreContactValuationAlgebra
+import Conjectures.Erdos.SkolemTailSpectrum
+import Conjectures.Erdos.SkolemTupleDiscriminant
+import Conjectures.Erdos.SkolemUniformRadical
+import Conjectures.Erdos.SkolemVandermondeCocharacterNondegeneracy
+import Conjectures.Goldbach.Anon13Common
 import Conjectures.Goldbach.Anon13Decide
+import Conjectures.Goldbach.Anon13Eventual
+import Conjectures.Goldbach.Anon13Positive
+import Conjectures.Goldbach.Anon13Unique
+import Conjectures.Goldbach.Anon13Zeros
+import Conjectures.Goldbach.Ogp13AlgebraicDecision
+import Conjectures.Goldbach.Ogp13AlgebraicDecomposition
+import Conjectures.Goldbach.Ogp13DominantGlobal
+import Conjectures.Goldbach.Ogp13DominantTail
 
+#check Conjectures.Goldbach.Anon13Common
+#print axioms Conjectures.Goldbach.Anon13Common
 #check Conjectures.Goldbach.Anon13Decide
 #print axioms Conjectures.Goldbach.Anon13Decide
+#check Conjectures.Goldbach.Anon13Eventual
+#print axioms Conjectures.Goldbach.Anon13Eventual
+#check Conjectures.Goldbach.Anon13Positive
+#print axioms Conjectures.Goldbach.Anon13Positive
+#check Conjectures.Goldbach.Anon13Unique
+#print axioms Conjectures.Goldbach.Anon13Unique
 #check Conjectures.Goldbach.Anon13Zeros
 #print axioms Conjectures.Goldbach.Anon13Zeros
+#check Conjectures.Goldbach.Ogp13AlgebraicDecision
+#print axioms Conjectures.Goldbach.Ogp13AlgebraicDecision
+#check Conjectures.Goldbach.Ogp13AlgebraicDecomposition
+#print axioms Conjectures.Goldbach.Ogp13AlgebraicDecomposition
+#check Conjectures.Goldbach.Ogp13DominantGlobal
+#print axioms Conjectures.Goldbach.Ogp13DominantGlobal
+#check Conjectures.Goldbach.Ogp13DominantTail
+#print axioms Conjectures.Goldbach.Ogp13DominantTail
+#check Conjectures.Erdos.SkolemActiveIndex
+#print axioms Conjectures.Erdos.SkolemActiveIndex
 #check Conjectures.Erdos.SkolemActiveSubsum
 #print axioms Conjectures.Erdos.SkolemActiveSubsum
+#check Conjectures.Erdos.SkolemAdaptedPresentationZeroComparison
+#print axioms Conjectures.Erdos.SkolemAdaptedPresentationZeroComparison
+#check Conjectures.Erdos.SkolemCoeffVector
+#print axioms Conjectures.Erdos.SkolemCoeffVector
+#check Conjectures.Erdos.SkolemCommonIndex
+#print axioms Conjectures.Erdos.SkolemCommonIndex
+#check Conjectures.Erdos.SkolemConfluentSamples
+#print axioms Conjectures.Erdos.SkolemConfluentSamples
+#check Conjectures.Erdos.SkolemContactNorm
+#print axioms Conjectures.Erdos.SkolemContactNorm
+#check Conjectures.Erdos.SkolemContactRestriction
+#print axioms Conjectures.Erdos.SkolemContactRestriction
+#check Conjectures.Erdos.SkolemCramerHeight
+#print axioms Conjectures.Erdos.SkolemCramerHeight
+#check Conjectures.Erdos.SkolemDifferentDivisibility
+#print axioms Conjectures.Erdos.SkolemDifferentDivisibility
+#check Conjectures.Erdos.SkolemDominantSimplePositivityThreshold
+#print axioms Conjectures.Erdos.SkolemDominantSimplePositivityThreshold
+#check Conjectures.Erdos.SkolemEffectivePeriod
+#print axioms Conjectures.Erdos.SkolemEffectivePeriod
+#check Conjectures.Erdos.SkolemEvalHeight
+#print axioms Conjectures.Erdos.SkolemEvalHeight
+#check Conjectures.Erdos.SkolemExplicitHeightGap
+#print axioms Conjectures.Erdos.SkolemExplicitHeightGap
+#check Conjectures.Erdos.SkolemGridSeparator
+#print axioms Conjectures.Erdos.SkolemGridSeparator
+#check Conjectures.Erdos.SkolemHeightOnePolynomial
+#print axioms Conjectures.Erdos.SkolemHeightOnePolynomial
+#check Conjectures.Erdos.SkolemInputCertificate
+#print axioms Conjectures.Erdos.SkolemInputCertificate
+#check Conjectures.Erdos.SkolemInputEnvelope
+#print axioms Conjectures.Erdos.SkolemInputEnvelope
+#check Conjectures.Erdos.SkolemIntegralDeterminant
+#print axioms Conjectures.Erdos.SkolemIntegralDeterminant
+#check Conjectures.Erdos.SkolemJordanChevalleyNewtonHenselSplitting
+#print axioms Conjectures.Erdos.SkolemJordanChevalleyNewtonHenselSplitting
+#check Conjectures.Erdos.SkolemKroneckerHeightStoppingThreshold
+#print axioms Conjectures.Erdos.SkolemKroneckerHeightStoppingThreshold
+#check Conjectures.Erdos.SkolemMergedTail
+#print axioms Conjectures.Erdos.SkolemMergedTail
+#check Conjectures.Erdos.SkolemNonunitMass
+#print axioms Conjectures.Erdos.SkolemNonunitMass
+#check Conjectures.Erdos.SkolemOrbitContact
+#print axioms Conjectures.Erdos.SkolemOrbitContact
+#check Conjectures.Erdos.SkolemOrbitIndex
+#print axioms Conjectures.Erdos.SkolemOrbitIndex
+#check Conjectures.Erdos.SkolemPointFieldTransfer
+#print axioms Conjectures.Erdos.SkolemPointFieldTransfer
+#check Conjectures.Erdos.SkolemPowerDiscriminant
+#print axioms Conjectures.Erdos.SkolemPowerDiscriminant
+#check Conjectures.Erdos.SkolemRadicalDescent
+#print axioms Conjectures.Erdos.SkolemRadicalDescent
+#check Conjectures.Erdos.SkolemRadicalLift
+#print axioms Conjectures.Erdos.SkolemRadicalLift
+#check Conjectures.Erdos.SkolemRootField
+#print axioms Conjectures.Erdos.SkolemRootField
+#check Conjectures.Erdos.SkolemSampleDescent
+#print axioms Conjectures.Erdos.SkolemSampleDescent
+#check Conjectures.Erdos.SkolemSampleHeight
+#print axioms Conjectures.Erdos.SkolemSampleHeight
+#check Conjectures.Erdos.SkolemSegreContactValuationAlgebra
+#print axioms Conjectures.Erdos.SkolemSegreContactValuationAlgebra
+#check Conjectures.Erdos.SkolemTailSpectrum
+#print axioms Conjectures.Erdos.SkolemTailSpectrum
+#check Conjectures.Erdos.SkolemTupleDiscriminant
+#print axioms Conjectures.Erdos.SkolemTupleDiscriminant
+#check Conjectures.Erdos.SkolemUniformRadical
+#print axioms Conjectures.Erdos.SkolemUniformRadical
+#check Conjectures.Erdos.SkolemVandermondeCocharacterNondegeneracy
+#print axioms Conjectures.Erdos.SkolemVandermondeCocharacterNondegeneracy

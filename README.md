@@ -1,4 +1,33 @@
-# 整数线性递推的 Skolem 问题 · The integer Skolem problem
+# Skolem 问题与有效零集 · Integer and algebraic recurrences
+
+**当前主分支**　整数与代数数递推的零点判定、完整零集分解，以及主导简单根条件下的非负性判定。代数输入采用共同本原元、不可约多项式与有理坐标编码，允许任意正阶。**下方 Zenodo v1.0.0 仅归档原整数版。**
+
+The current branch covers effective zero sets over algebraic inputs and positivity under spectral restrictions. It makes no fixed-order complexity claim. The original DOI covers the integer release only.
+
+| 要复核的结论 | Lean 入口 |
+|---|---|
+| 整数输入 | [判定](Conjectures/Goldbach/Anon13Decide.lean) · [分解](Conjectures/Goldbach/Anon13Zeros.lean) |
+| 代数数输入 | [判定](Conjectures/Goldbach/Ogp13AlgebraicDecision.lean) · [分解](Conjectures/Goldbach/Ogp13AlgebraicDecomposition.lean) |
+| 受限实代数递推 | [处处非负](Conjectures/Goldbach/Ogp13DominantGlobal.lean) · [最终非负](Conjectures/Goldbach/Ogp13DominantTail.lean) |
+
+[48 条任务记录](TASKS.md) · [逐文件来源](SOURCES.md)。本次收录 47 个任务入口，含全部 10 项应用。SkolemContactSupport 在任务台已通过，所用快照中缺该辅助文件，未纳入本地审计。所列主定理不导入它。
+
+### 从干净检出复现 · Reproduce
+
+安装 [elan](https://github.com/leanprover/elan) 和 Python 3.9+。以下命令从仓库外开始，已检出时可从对应目录的 `lean --version` 开始。
+
+```sh
+git clone https://github.com/OurGoldbachProofs/integer-skolem-lean.git
+cd integer-skolem-lean
+lean --version
+lake exe cache get
+lake build
+python3 check.py
+```
+
+预期 Lean 4.36.0。沿用 [依赖锁](lake-manifest.json)，无需 `lake update`。缓存只用于 Mathlib 等依赖。Windows 可用 `python check.py`。内存紧张时先设置 `LEAN_NUM_THREADS=1`，失败后保留 `.lake` 重跑即可。
+
+[check.py](check.py) 运行 `lake env lean Audit.lean`，逐一匹配 [Audit.lean](Audit.lean) 的 `#check` 与 `#print axioms`。成功时末行应为 `PASS: 47 declarations`。公理仅允许 `propext`、`Classical.choice`、`Quot.sound` 的子集。漏项、额外公理或 Lean 报错都会导致非零退出。请查看[本项目独立构建日志](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml)，以相应提交的运行结果为准。上游验收不等同于本次重新构建通过。
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181672.svg)](https://doi.org/10.5281/zenodo.25181672) · [软件归档 v1.0.0](https://zenodo.org/records/25181672) · [源码标签](https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/v1.0.0)
 
@@ -8,7 +37,7 @@ The Goldbach project’s first verified Lean proofs for these tasks establish de
 
 **上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fb0c543b432aa5719b89738316cb8ac6cc2128aa/lean/Conjectures/Goldbach/Anon13Decide.lean) · [主定理入口](Conjectures/Goldbach/Anon13Decide.lean)
 
-**主仓首杀时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
+**整数版主仓首杀时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
 
 | 成果 | 上游贡献者 | 验收提交作者时间 | 首次合入 main |
 |---|---|---|---|
@@ -27,28 +56,13 @@ $$
 
 **Theorem.** For integer linear recurrences of arbitrary positive order, the existence of a zero is decidable. A computable procedure returns the entire zero set as finitely many points and arithmetic progressions with positive periods. Repeated characteristic roots are allowed.
 
-## 两个证明入口
+## 整数版的两个证明入口
 
 [零点判定](Conjectures/Goldbach/Anon13Decide.lean) 将零集表示转为布尔值，检查有限点和周期列表是否同时为空。[零集计算](Conjectures/Goldbach/Anon13Zeros.lean) 将有效周期与枚举算法组合起来。两条定理均证明可计算算法存在，未给出运行时间保证。
 
-[配套论文仓库](https://github.com/OurGoldbachProofs/general-skolem-decidability) 还讨论代数输入与固定阶复杂度。这里仅核验整数版上述两条结论。证明链包含 [有效 Vojta 的乘积估计](Conjectures/Erdos/Ms19VojtaProductCount.lean) 和 OpenAI 数学模块的社区适配。
+[配套论文仓库](https://github.com/OurGoldbachProofs/general-skolem-decidability) 还讨论代数输入与固定阶复杂度。现版加入代数输入与受限正性定理，未核验固定阶多项式时间。证明链包含 [有效 Vojta 的乘积估计](Conjectures/Erdos/Ms19VojtaProductCount.lean) 和 OpenAI 数学模块的社区适配。
 
 [经典问题](https://ora.ox.ac.uk/objects/uuid%3Ae7b28663-badf-4f12-8444-a4f83fa85a88)已有[更早公告](https://isitsolved.com/claims/3854)。[OMA 的 11 月提交](https://github.com/lefttosolve2/open-math-agents/commit/3955597deab320ad1b3ebb85fc6a9abe3dd814cb)仅提供带 `sorry` 的声明。完整证明的全球优先权待核实。
-
-## 复现 · Reproduction
-
-[首次独立构建日志](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206) · [最新工作流记录](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml)
-
-```sh
-git clone https://github.com/OurGoldbachProofs/integer-skolem-lean.git
-cd integer-skolem-lean
-lean --version
-lake exe cache get
-lake build
-lake env lean Audit.lean
-```
-
-Lean 4.36.0 · [依赖锁定](lake-manifest.json)。[独立 CI](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml) 复用 Mathlib 缓存，从源码构建项目，对主定理和关键输入运行 `#check` 与 `#print axioms`。请以对应提交的日志为准，只有构建成功且各项公理恰为 `propext`、`Classical.choice` 和 `Quot.sound` 才通过。上游验收与独立复核分开记录。
 
 ## 贡献与引用 · Credits
 
