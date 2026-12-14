@@ -1,5 +1,9 @@
 # Skolem 问题与有效零集 · Integer and algebraic recurrences
 
+**2026 年 12 月 14 日，Goldbach 项目首次用 Lean 解决了任意正阶整数线性递推的 Skolem 问题**，即判定序列是否出现零项。项目还形式化证明了**有效 Skolem–Mahler–Lech 定理的整数版**，可计算所有零项的位置，并将它们表示为有限集与有限多个等差数列的并。
+
+[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)首次合入时间（北京时间）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。“首次”限于上游项目验收记录，全球优先权尚未核定。
+
 **当前主分支**　整数与代数数递推的零点判定、完整零集分解，以及主导简单根条件下的非负性判定。代数输入采用共同本原元、不可约多项式与有理坐标编码，允许任意正阶。**下方 Zenodo v1.0.0 仅归档原整数版。**
 
 The current branch covers effective zero sets over algebraic inputs and positivity under spectral restrictions. It makes no fixed-order complexity claim. The original DOI covers the integer release only.
