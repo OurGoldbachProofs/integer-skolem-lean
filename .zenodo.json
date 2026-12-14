@@ -1,0 +1,26 @@
+{
+  "title": "The integer Skolem problem and effective zero sets of linear recurrences in Lean 4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "OurGoldbachProofs"
+    }
+  ],
+  "description": "For integer linear recurrences of arbitrary positive order, this software formalizes decidability of the existence of a zero and computation of the full zero set as a finite set and finitely many arithmetic progressions. The upstream proofs are by quietsmile and a-cold-bird with community dependencies. The archive does not cover the complexity or positivity results in the companion manuscript. Includes pinned Lean 4.36.0 dependencies, provenance and axiom audit commands. See the linked repository for build status.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "skolem-problem",
+    "linear-recurrences",
+    "computability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

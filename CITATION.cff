@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and credit the upstream contributors in README.md."
+title: "The integer Skolem problem and effective zero sets of linear recurrences in Lean 4"
+type: software
+authors:
+  - name: "OurGoldbachProofs"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/OurGoldbachProofs/integer-skolem-lean"
