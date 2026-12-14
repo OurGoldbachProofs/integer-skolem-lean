@@ -1,5 +1,7 @@
 # 整数线性递推的 Skolem 问题 · The integer Skolem problem
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181672.svg)](https://doi.org/10.5281/zenodo.25181672) · [软件归档 v1.0.0](https://zenodo.org/records/25181672) · [源码标签](https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/v1.0.0)
+
 **Goldbach 主仓首次用 Lean 形式化证明**任意正整数阶的整数线性递推序列可判定是否有零项，并可计算完整零集（Skolem 问题与有效 Skolem–Mahler–Lech 定理）。
 
 The Goldbach project’s first verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. Priority is scoped to the upstream tasks. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
@@ -59,3 +61,10 @@ Lean 4.36.0 · [依赖锁定](lake-manifest.json)。[独立 CI](https://github.c
 验收提交 [`fb0c543b432aa5719b89738316cb8ac6cc2128aa`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/fb0c543b432aa5719b89738316cb8ac6cc2128aa)
 
 引用时请列出上表贡献者及主仓协作者、本文标题、OurGoldbachProofs（整理，2026）和所用提交版本。原证明文件按[上游快照](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/1956ace84dc4eab736f0ef4c4689b694b8e2a80e/lean) 原样收录。[Apache-2.0](LICENSE)
+
+## 软件归档 · Software archive
+
+引用此版本请使用 [版本 DOI 10.5281/zenodo.25181672](https://doi.org/10.5281/zenodo.25181672)。跨版本引用可使用 [概念 DOI 10.5281/zenodo.25181671](https://doi.org/10.5281/zenodo.25181671)。
+
+- Git [`db766713302995c97187892ef30e92e7866180b8`](https://github.com/OurGoldbachProofs/integer-skolem-lean/commit/db766713302995c97187892ef30e92e7866180b8)
+- `integer-skolem-lean-v1.0.0.zip` · SHA-256 `df24c12e8dbb79a26315cf682275056a5960e4d92890d5ff47717783743bbf68`
