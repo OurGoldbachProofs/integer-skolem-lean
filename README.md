@@ -4,6 +4,24 @@
 
 [上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)首次合入时间（北京时间）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。本项目不主张全球首证。
 
+## 与 Baccetti 首版证明的区别
+
+双方都处理任意正阶整数递推，允许重根，并给出完整零集的有限描述。**最值得区分的是固定阶时的计算成本，以及正性判定允许哪些重根。** 以下比较[我们的手稿（定理 1–3）](https://github.com/OurGoldbachProofs/anon-manuscript/blob/74aa54e057/13-general-skolem-decidability-and-positivity/paper/main.tex)与 [Baccetti 首版论文](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/paper/skolem.tex)，仅列两篇论文直接陈述的结果。
+
+| 问题 | 我们的手稿 | Baccetti 首版 |
+|---|---|---|
+| 零点判定与完整零集 | 直接接受精确给出的代数数系数和初值 | 主定理以整数系数和整数初值表述 |
+| 算法需要多长时间 | 对每个固定阶，整数输入的判定和完整零集输出都可在输入二进制长度的确定性多项式时间内完成。阶数可变时不作此承诺 | 给出随阶数与输入数值上界变化的可计算停止界，未在首版中给出相同的多项式时间保证 |
+| 处处非负与最终非负 | 对实值代数递推，按周期拆分并合并同类项后，每个非零尾部子序列中，模最大的根所乘的多项式都须为常数 | 要求特征根全部互异且非零，给出仅依赖阶数与输入数值上界的统一检查截止点 |
+
+例如，$u_n=3^n+n2^n$ 的最小特征多项式为 $(x-3)(x-2)^2$。重根 2 只产生增长较慢的项，主根 3 的系数恒为 1。因此它满足我们手稿的正性条件，却不满足对方正性定理的单根条件。这个例子只说明假设的差别，双方的零点判定都允许重根。
+
+**证明路线也有区别。** 我们从 OpenAI 的有效截断 Vojta 不等式出发，逐处控制接触项，构造无加法误差的高度比较，再沿例外子簇降维。固定阶分析还要单独处理远处的多项式公共根，避免直接计算巨大幂。Baccetti 从同一工作的算术 Jacobian 估计出发，用两组对数微分和刚性引理控制抵消，再按求和项数下降，导出停止界。
+
+**验证范围**　[配套 Lean 仓库](https://github.com/OurGoldbachProofs/integer-skolem-lean)列出逐项定理与构建记录。固定阶多项式时间界属于论文论证，不能从 Lean 的可计算性定理推出。以上差异也不足以确定全球优先权。
+
+## 复现入口
+
 **当前主分支**　整数与代数数递推的零点判定、完整零集分解，以及主导简单根条件下的非负性判定。代数输入采用共同本原元、不可约多项式与有理坐标编码，允许任意正阶。**下方 Zenodo v1.0.0 仅归档原整数版。**
 
 The current branch covers effective zero sets over algebraic inputs and positivity under spectral restrictions. It makes no fixed-order complexity claim. The original DOI covers the integer release only.
