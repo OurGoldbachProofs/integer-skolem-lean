@@ -1,6 +1,10 @@
 # 整数线性递推的 Skolem 问题 · The integer Skolem problem
 
-**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fb0c543b432aa5719b89738316cb8ac6cc2128aa/lean/Conjectures/Goldbach/Anon13Decide.lean) · [本仓入口](Conjectures/Goldbach/Anon13Decide.lean)
+**Goldbach 主仓首次用 Lean 形式化证明**任意正整数阶的整数线性递推序列可判定是否有零项，并可计算完整零集（Skolem 问题与有效 Skolem–Mahler–Lech 定理）。
+
+The Goldbach project’s first verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. Priority is scoped to the upstream tasks. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
+
+**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fb0c543b432aa5719b89738316cb8ac6cc2128aa/lean/Conjectures/Goldbach/Anon13Decide.lean) · [主定理入口](Conjectures/Goldbach/Anon13Decide.lean)
 
 **主仓首杀时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
 
@@ -9,7 +13,7 @@
 | 完整零集 | [@a-cold-bird](https://github.com/a-cold-bird) | 11:31:26 | [11:31:35 · #10929](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929) |
 | 零点判定 | [@quietsmile](https://github.com/quietsmile) | 11:34:23 | [11:34:34 · #10930](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930) |
 
-时间取自 GitHub PR 的 `merged_at`，仅表示该任务首次核验并合入主仓。全球优先权见下文。
+“首次”按上表对应任务的主仓验收记录界定。合入时间取自 GitHub PR 的 `merged_at`，仅表示该任务首次核验并合入主仓。不据此主张全球首证。
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml) · [公理检查](Audit.lean) · [逐文件来源](SOURCES.md)
 
@@ -30,6 +34,8 @@ $$
 [经典问题](https://ora.ox.ac.uk/objects/uuid%3Ae7b28663-badf-4f12-8444-a4f83fa85a88)已有[更早公告](https://isitsolved.com/claims/3854)。[OMA 的 11 月提交](https://github.com/lefttosolve2/open-math-agents/commit/3955597deab320ad1b3ebb85fc6a9abe3dd814cb)仅提供带 `sorry` 的声明。完整证明的全球优先权待核实。
 
 ## 复现 · Reproduction
+
+[首次独立构建日志](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206) · [最新工作流记录](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/workflows/lean.yml)
 
 ```sh
 git clone https://github.com/OurGoldbachProofs/integer-skolem-lean.git
