@@ -1,0 +1,1 @@
+Follow the [OurGoldbachProofs repository standard](https://github.com/OurGoldbachProofs/math-repository-standard). Preserve upstream notices, update SOURCES.md after any source change, and rerun lake build and lake env lean Audit.lean before release. Distinguish task naming from historical attribution.
