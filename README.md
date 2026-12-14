@@ -1,8 +1,8 @@
 # Skolem 问题与有效零集 · Integer and algebraic recurrences
 
-**2026 年 12 月 14 日，Goldbach 项目首次用 Lean 解决了任意正阶整数线性递推的 Skolem 问题**，即判定序列是否出现零项。项目还形式化证明了**有效 Skolem–Mahler–Lech 定理的整数版**，可计算所有零项的位置，并将它们表示为有限集与有限多个等差数列的并。
+**2026 年 12 月 14 日，Goldbach 项目用 Lean 形式化证明了任意正阶整数线性递推的 Skolem 问题可判定**，即判定序列是否出现零项。项目还形式化证明了**有效 Skolem–Mahler–Lech 定理的整数版**，可计算所有零项的位置，并将它们表示为有限集与有限多个等差数列的并。
 
-[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)首次合入时间（北京时间）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。“首次”限于上游项目验收记录，全球优先权尚未核定。
+[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)首次合入时间（北京时间）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。本项目不主张全球首证。
 
 **当前主分支**　整数与代数数递推的零点判定、完整零集分解，以及主导简单根条件下的非负性判定。代数输入采用共同本原元、不可约多项式与有理坐标编码，允许任意正阶。**下方 Zenodo v1.0.0 仅归档原整数版。**
 
@@ -66,7 +66,7 @@ $$
 
 [配套论文仓库](https://github.com/OurGoldbachProofs/general-skolem-decidability) 还讨论代数输入与固定阶复杂度。现版加入代数输入与受限正性定理，未核验固定阶多项式时间。证明链包含 [有效 Vojta 的乘积估计](Conjectures/Erdos/Ms19VojtaProductCount.lean) 和 OpenAI 数学模块的社区适配。
 
-[经典问题](https://ora.ox.ac.uk/objects/uuid%3Ae7b28663-badf-4f12-8444-a4f83fa85a88)已有[更早公告](https://isitsolved.com/claims/3854)。[OMA 的 11 月提交](https://github.com/lefttosolve2/open-math-agents/commit/3955597deab320ad1b3ebb85fc6a9abe3dd814cb)仅提供带 `sorry` 的声明。完整证明的全球优先权待核实。
+[经典问题](https://ora.ox.ac.uk/objects/uuid%3Ae7b28663-badf-4f12-8444-a4f83fa85a88)已有[更早公告](https://isitsolved.com/claims/3854)。[OMA 的 11 月提交](https://github.com/lefttosolve2/open-math-agents/commit/3955597deab320ad1b3ebb85fc6a9abe3dd814cb)仅提供带 `sorry` 的声明。另见页首更早的公开形式化证明。
 
 ## 贡献与引用 · Credits
 
