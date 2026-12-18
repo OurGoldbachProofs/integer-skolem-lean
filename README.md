@@ -1,10 +1,12 @@
 # Skolem 问题与有效零集 · Integer and algebraic recurrences
 
-**整数版零点判定和完整零集计算的 Lean 证明，Baccetti 先公开。** [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 比 Goldbach 主仓合入早约 26 小时。公开记录无法确定双方私下完成的先后。
+**同期工作，一题多解。** 2026 年 12 月，Goldbach 项目与 Francesco Baccetti 分别用 Lean 证明了同一结果。对任意正阶整数线性递推，即使特征根有重根，也能判定序列是否出现零项，并计算出全部零项的位置。两份证明采用不同路线，公开记录中 Baccetti 的首版发布比 Goldbach 主仓合入早约 26 小时。
 
 **与 Baccetti 首版相比，当前 Lean 定理有两处扩展。** [零集计算](Conjectures/Goldbach/Ogp13AlgebraicDecomposition.lean)直接接受精确编码的代数数系数和初值。[处处非负](Conjectures/Goldbach/Ogp13DominantGlobal.lean)和[最终非负](Conjectures/Goldbach/Ogp13DominantTail.lean)判定允许部分重根，具体条件见下表。**固定阶整数输入的多项式时间界仅在手稿中论证，尚未用 Lean 验证。**
 
-[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)合入时间（北京时间 2026 年 12 月 14 日）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。本项目不主张全球首证。
+**时间线（北京时间）**　12 月 10 日，Goldbach 已[形式化经典 Skolem–Mahler–Lech 定理](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/8b82f5b7e3a6ee52d44a7a74fca41b07a8ba126f)，证明零集可以表示为有限集与有限多个等差数列的并。这一步只证明表示存在，尚未给出从递推数据计算该表示的统一算法。
+
+[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)合入时间（北京时间 2026 年 12 月 14 日）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。“同期”指两份证明在相近时间公开。现有记录不能确定双方私下完成的先后或是否完全独立。
 
 ## 与 Baccetti 首版证明的区别
 
@@ -57,7 +59,7 @@ python3 check.py
 
 **Goldbach 主仓用 Lean 形式化证明**任意正整数阶的整数线性递推序列可判定是否有零项，并可计算完整零集（Skolem 问题与有效 Skolem–Mahler–Lech 定理）。
 
-The Goldbach project’s verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. Baccetti v1.0.0 publicly released both integer results before the Goldbach merges. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
+The Goldbach project’s verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. The two projects used different proof strategies in contemporaneous work. Baccetti v1.0.0 publicly released both integer results before the Goldbach merges. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
 
 **上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fb0c543b432aa5719b89738316cb8ac6cc2128aa/lean/Conjectures/Goldbach/Anon13Decide.lean) · [主定理入口](Conjectures/Goldbach/Anon13Decide.lean)
 
