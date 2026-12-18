@@ -1,10 +1,10 @@
 # Skolem 问题与有效零集 · Integer and algebraic recurrences
 
-**数学影响力自评 · 菲尔兹奖级影响潜力（一般 Skolem 问题）**　任意阶零点判定把零集结构定理推进到有效计算。评级针对问题本身，已有更早公开的整数版证明。本文手稿另给出固定阶多项式时间论证，该复杂度结论未纳入 Lean 验证。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+**整数版零点判定和完整零集计算的 Lean 证明，Baccetti 先公开。** [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 比 Goldbach 主仓合入早约 26 小时。公开记录无法确定双方私下完成的先后。
 
-**2026 年 12 月 14 日，Goldbach 项目用 Lean 形式化证明了任意正阶整数线性递推的 Skolem 问题可判定**，即判定序列是否出现零项。项目还形式化证明了**有效 Skolem–Mahler–Lech 定理的整数版**，可计算所有零项的位置，并将它们表示为有限集与有限多个等差数列的并。
+**与 Baccetti 首版相比，当前 Lean 定理有两处扩展。** [零集计算](Conjectures/Goldbach/Ogp13AlgebraicDecomposition.lean)直接接受精确编码的代数数系数和初值。[处处非负](Conjectures/Goldbach/Ogp13DominantGlobal.lean)和[最终非负](Conjectures/Goldbach/Ogp13DominantTail.lean)判定允许部分重根，具体条件见下表。**固定阶整数输入的多项式时间界仅在手稿中论证，尚未用 Lean 验证。**
 
-[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)首次合入时间（北京时间）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。本项目不主张全球首证。
+[上游主仓](https://github.com/CGandGameEngineLearner/goldbach-proofs)合入时间（北京时间 2026 年 12 月 14 日）为[完整零集 11:31:35](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10929)、[零点判定 11:34:34](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10930)。[两项整数版主定理均已通过编译和公理检查](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49236277772)。更早的 [Baccetti v1.0.0](https://github.com/fcescob/skolem/releases/tag/v1.0.0) 已于北京时间 2026 年 12 月 13 日 09:31:15 公开[同范围的 Lean 判定与零集证明](https://github.com/fcescob/skolem/blob/31fa2fa0a4895f0bd7d2bbe0518a1d750a43c5fb/Audit.lean#L9-L20)。本项目不主张全球首证。
 
 ## 与 Baccetti 首版证明的区别
 
@@ -55,13 +55,13 @@ python3 check.py
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181672.svg)](https://doi.org/10.5281/zenodo.25181672) · [软件归档 v1.0.0](https://zenodo.org/records/25181672) · [源码标签](https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/v1.0.0)
 
-**Goldbach 主仓首次用 Lean 形式化证明**任意正整数阶的整数线性递推序列可判定是否有零项，并可计算完整零集（Skolem 问题与有效 Skolem–Mahler–Lech 定理）。
+**Goldbach 主仓用 Lean 形式化证明**任意正整数阶的整数线性递推序列可判定是否有零项，并可计算完整零集（Skolem 问题与有效 Skolem–Mahler–Lech 定理）。
 
-The Goldbach project’s first verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. Priority is scoped to the upstream tasks. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
+The Goldbach project’s verified Lean proofs for these tasks establish decidability of the integer Skolem problem and effective computation of the entire zero set in arbitrary positive order. Baccetti v1.0.0 publicly released both integer results before the Goldbach merges. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/integer-skolem-lean/actions/runs/49234167206).
 
 **上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fb0c543b432aa5719b89738316cb8ac6cc2128aa/lean/Conjectures/Goldbach/Anon13Decide.lean) · [主定理入口](Conjectures/Goldbach/Anon13Decide.lean)
 
-**整数版主仓首杀时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
+**整数版主仓验收时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
 
 | 成果 | 上游贡献者 | 验收提交作者时间 | 首次合入 main |
 |---|---|---|---|
